@@ -13,6 +13,7 @@ Identidade Secreta, Descrição, Aparições em HQs, Séries, Eventos, História
 <img width="384" height="748" alt="Captura de tela 2025-10-28 045659" src="https://github.com/user-attachments/assets/d6c09149-fe02-4c61-b28f-f29412440165" />
 
 # 3.3 Mapa de Navegações:
+<img width="1019" height="1012" alt="image" src="https://github.com/user-attachments/assets/5ef3db6e-5d8f-4a15-8056-99e54800f9f9" />
 
 # 3.4 Vídeo de funcionamento:
 
