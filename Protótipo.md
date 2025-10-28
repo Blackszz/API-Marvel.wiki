@@ -25,9 +25,7 @@
 
 <h2>3.4 Vídeo de Funcionamento</h2>
 <p>Prévia demonstrativa do aplicativo:</p>
-<video aling="center">
 
 https://github.com/user-attachments/assets/457b4091-37b9-4f0d-a1b9-38a7a685ec46
 
-</video>
 <p><em>(podendo sofrer alterações ao decorrer do projeto)</em></p>
