@@ -1,8 +1,25 @@
-# 1.1 Método de Acesso
- A API pode ser acessada pelo seguinte link: https://developer.marvel.com/docs#!/public/getComicsCollection_get_6
+<h1>1️⃣ API e Seus Métodos</h1>
 
-# 1.2 Método de Autenticação
- A API é publica, porém para visualizá-la como tester é necessário uma autenticação.  A autenticação é feita por uma chave de acesso que é recebida após fazer o login ou criar a sua conta, o acesso não é liberado instantaneamente, então pode levar algum tempo.
+<h2>1.1 Método de Acesso</h2>
+<p>
+  A API pode ser acessada pelo seguinte link:
+  <a href="https://developer.marvel.com/docs#!/public/getComicsCollection_get_6" target="_blank">
+    Marvel Developer - Documentação Oficial
+  </a>
+</p>
 
-# 1.2 Método de Chamada
- O principal método usado para chamar as informações é o GET, que chama a devida informação com base no ID do personagem.
+<h2>1.2 Método de Autenticação</h2>
+<p>
+  A API é pública, porém requer autenticação para uso como tester. 
+  A autenticação é feita por uma <strong>chave de acesso</strong> (API Key) 
+  obtida após criar uma conta no portal da Marvel.
+</p>
+<p>
+  O acesso pode levar alguns minutos para ser liberado após o cadastro.
+</p>
+
+<h2>1.3 Método de Chamada</h2>
+<p>
+  O principal método utilizado para obter informações é o <strong>GET</strong>, 
+  que busca dados com base no <em>ID</em> do personagem.
+</p>
