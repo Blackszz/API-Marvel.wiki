@@ -144,7 +144,7 @@ Abaixo estão os principais endpoints utilizados neste projeto:
   A autenticação pode levar alguns minutos para ser ativada após o cadastro.
 </blockquote>
 
-# 2.2 Parâmetros e Retornos:
+# 2.2 Parâmetros e Retornos
 
  O principal parâmetro utilizado será o id, pois ele será o responsável pela busca e navegação entre os personagens.
  
