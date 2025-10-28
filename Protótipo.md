@@ -7,8 +7,8 @@
   O app contará com modo claro e escuro (podendo sofrer alterações).
 </p>
 <p><em>Imagens de referência:</em></p>
-<img src="https://github.com/user-attachments/assets/b9180da9-e6ca-4ebc-a0cc-2772abc803ab" width="45%">
-<img src="https://github.com/user-attachments/assets/7994c5db-a2ea-490b-892c-8ec194f7176e" width="45%">
+<img src="https://github.com/user-attachments/assets/77b86cbd-0c2c-4952-9368-d40107380d09" width="45%">
+<img src="https://github.com/user-attachments/assets/59497785-6609-41ac-82cd-47e914c04598" width="45%">
 
 <h2>3.2 Tela de Informações</h2>
 <p>
@@ -16,8 +16,8 @@
   A imagem principal do personagem será obtida da API.
 </p>
 <p><em>Imagens de referência:</em></p>
-<img src="https://github.com/user-attachments/assets/28e649d4-3c58-4043-b432-7dc9b009d610" width="45%">
-<img src="https://github.com/user-attachments/assets/d6c09149-fe02-4c61-b28f-f29412440165" width="45%">
+<img src="https://github.com/user-attachments/assets/33894975-5a7f-41b2-a305-274b69e0aab9" width="45%">
+<img src="https://github.com/user-attachments/assets/6319f22a-724e-4848-86bf-2b0b9cbf3050" width="45%">
 
 <h2>3.3 Mapa de Navegações</h2>
 <p>O mapa ilustra as conexões entre as telas e navegações internas.</p>
