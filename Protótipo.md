@@ -17,5 +17,8 @@ Identidade Secreta, Descrição, Aparições em HQs, Séries, Eventos, História
 # 3.4 Vídeo de funcionamento:
 
 
-https://github.com/user-attachments/assets/ae28f187-c46b-4242-98e9-8d7a7b75f74d
+
 (podendo sofrer alterações ao decorrer do projeto)
+
+https://github.com/user-attachments/assets/457b4091-37b9-4f0d-a1b9-38a7a685ec46
+
