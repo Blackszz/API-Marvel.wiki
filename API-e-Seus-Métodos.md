@@ -3,8 +3,8 @@
 <h2>1.1 Método de Acesso</h2>
 <p>
   A API pode ser acessada pelo seguinte link:
-  <a href="https://developer.marvel.com/docs#!/public/getComicsCollection_get_6" target="_blank">
-    Marvel Developer - Documentação Oficial
+  <a href="https://superheroapi.com/" target="_blank">
+    SuperHero API
   </a>
 </p>
 
